@@ -3,6 +3,15 @@
 Una interfaz moderna y adaptable de preguntas frecuentes con acordeón para una plataforma ficticia de streaming musical llamada **BeatFlow**.  
 Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz en modo oscuro, efectos luminosos al pasar el cursor e interacción de acordeón.
 
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Lenguaje-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Lenguaje JavaScript" />
+  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Frontend HTML5 y CSS3" />
+  <img src="https://img.shields.io/badge/Recursos-Bootstrap%20Icons%20%2B%20Google%20Fonts-7952b3" alt="Recursos Bootstrap Icons y Google Fonts" />
+  <img src="https://img.shields.io/badge/Contenido-FAQ%20Accordion-6f42c1" alt="Contenido acordeón de preguntas frecuentes" />
+  <img src="https://img.shields.io/badge/Despliegue-Vercel-000000?logo=vercel&logoColor=white" alt="Despliegue en Vercel" />
+</p>
+
 ## Características
 -  Interfaz inspirada en una plataforma moderna de streaming
 -  Diseño en modo oscuro

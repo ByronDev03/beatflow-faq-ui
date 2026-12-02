@@ -3,8 +3,6 @@
 Una interfaz moderna y adaptable de preguntas frecuentes con acordeón para una plataforma ficticia de streaming musical llamada **BeatFlow**.  
 Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz en modo oscuro, efectos luminosos al pasar el cursor e interacción de acordeón.
 
----
-
 ## Características
 -  Interfaz inspirada en una plataforma moderna de streaming
 -  Diseño en modo oscuro
@@ -15,8 +13,6 @@ Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz e
 -  Tipografía limpia y moderna
 -  Desplegado con Vercel
 
----
-
 ## Tecnologías utilizadas
 - HTML5
 - CSS3
@@ -24,20 +20,11 @@ Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz e
 - Bootstrap Icons
 - Google Fonts
 
----
-
 ## Vista previa
 
 <div align="center">
   <img src="assets/beatflow-faq.png" width="600" alt="Vista previa de la interfaz de preguntas frecuentes de BeatFlow"/>
 </div>
-
----
-
-## Demostración en vivo
-https://beatflow-faq-ui.vercel.app
-
----
 
 ## Estructura del proyecto
 ```bash
@@ -50,8 +37,6 @@ https://beatflow-faq-ui.vercel.app
 ├── README.md      # Documentación del proyecto
 └── LICENSE        # Reglas de uso legal
 ```
-
----
 
 ## Para comenzar
 
@@ -69,8 +54,6 @@ cd beatflow-faq-ui
 
 Luego, simplemente abre `index.html` en tu navegador.
 
----
-
 ## Objetivo del proyecto
 **Este proyecto fue creado para practicar y mejorar las habilidades de desarrollo frontend, incluyendo:**
 - Manipulación del DOM
@@ -80,12 +63,8 @@ Luego, simplemente abre `index.html` en tu navegador.
 - Mejoras de UI/UX
 - Componentes interactivos
 
----
-
 ## Licencia
 Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
-
----
 
 ## Autor
 *Desarrollado por Byron Jorge Ortega Cuenca*

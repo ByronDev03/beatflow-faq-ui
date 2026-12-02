@@ -1,23 +1,23 @@
-<h1 align="center">BeatFlow — Streaming Platform FAQ</h1>
+<h1 align="center">BeatFlow — Preguntas frecuentes de la plataforma de streaming</h1>
 
-A modern and responsive FAQ accordion interface for a fictional music streaming platform called **BeatFlow**.  
-Built with **HTML, CSS and JavaScript** featuring smooth animations, dark mode UI, glowing hover effects and interactive accordion behavior.
-
----
-
-## Features
--  Modern streaming platform inspired UI
--  Dark mode design
--  Smooth accordion animations
--  Glowing hover effects
--  Fully responsive layout
--  Interactive FAQ behavior with JavaScript
--  Clean and modern typography
--  Deployed with Vercel
+Una interfaz moderna y adaptable de preguntas frecuentes con acordeón para una plataforma ficticia de streaming musical llamada **BeatFlow**.  
+Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz en modo oscuro, efectos luminosos al pasar el cursor e interacción de acordeón.
 
 ---
 
-## Technologies Used
+## Características
+-  Interfaz inspirada en una plataforma moderna de streaming
+-  Diseño en modo oscuro
+-  Animaciones fluidas del acordeón
+-  Efectos luminosos al pasar el cursor
+-  Diseño totalmente adaptable
+-  Interacción de preguntas frecuentes con JavaScript
+-  Tipografía limpia y moderna
+-  Desplegado con Vercel
+
+---
+
+## Tecnologías utilizadas
 - HTML5
 - CSS3
 - JavaScript
@@ -26,66 +26,66 @@ Built with **HTML, CSS and JavaScript** featuring smooth animations, dark mode U
 
 ---
 
-## Preview
+## Vista previa
 
 <div align="center">
-  <img src="assets/beatflow-faq.png" width="600" alt="BeatFlow FAQ UI Preview"/>
+  <img src="assets/beatflow-faq.png" width="600" alt="Vista previa de la interfaz de preguntas frecuentes de BeatFlow"/>
 </div>
 
 ---
 
-##  Live Demo
+## Demostración en vivo
 https://beatflow-faq-ui.vercel.app
 
 ---
 
-## Project Structure
+## Estructura del proyecto
 ```bash
 /beatflow-faq-ui
 │
-├── assets/        # Icons and resources
-├── index.html     # Main structure
-├── styles.css     # PFAQ styles
-├── main.js        # FAQ logic
-├── README.md      # Project documentation
-└── LICENSE        # Legal usage rules
+├── assets/        # Iconos y recursos
+├── index.html     # Estructura principal
+├── styles.css     # Estilos de preguntas frecuentes
+├── main.js        # Lógica de preguntas frecuentes
+├── README.md      # Documentación del proyecto
+└── LICENSE        # Reglas de uso legal
 ```
 
 ---
 
-## Getting Started
+## Para comenzar
 
-Clone the repository:
+Clona el repositorio:
 
 ```bash
 git clone https://github.com/ByronDev03/beatflow-faq-ui.git
 ```
 
-Open the project folder:
+Abre la carpeta del proyecto:
 
 ```bash
 cd beatflow-faq-ui
 ```
 
-Then simply open `index.html` in your browser.
+Luego, simplemente abre `index.html` en tu navegador.
 
 ---
 
-## Project Goal
-**This project was created to practice and improve frontend development skills including:**
-- DOM manipulation
-- Event handling
-- Responsive design
-- CSS transitions and animations
-- UI/UX improvements
-- Interactive components
+## Objetivo del proyecto
+**Este proyecto fue creado para practicar y mejorar las habilidades de desarrollo frontend, incluyendo:**
+- Manipulación del DOM
+- Manejo de eventos
+- Diseño adaptable
+- Transiciones y animaciones CSS
+- Mejoras de UI/UX
+- Componentes interactivos
 
 ---
 
-## License
-This project is open source and available under the MIT License.
+## Licencia
+Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
 
 ---
 
-## Author
-*Developed by Byron Jorge Ortega Cuenca*
+## Autor
+*Desarrollado por Byron Jorge Ortega Cuenca*

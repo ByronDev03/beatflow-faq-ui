@@ -3,7 +3,6 @@
 Una interfaz moderna y adaptable de preguntas frecuentes con acordeón para una plataforma ficticia de streaming musical llamada **BeatFlow**.  
 Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz en modo oscuro, efectos luminosos al pasar el cursor e interacción de acordeón.
 
-
 <p align="center">
   <img src="https://img.shields.io/badge/Lenguaje-JavaScript-f7df1e?logo=javascript&logoColor=black" alt="Lenguaje JavaScript" />
   <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3-e34f26?logo=html5&logoColor=white" alt="Frontend HTML5 y CSS3" />
@@ -13,14 +12,14 @@ Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz e
 </p>
 
 ## Características
--  Interfaz inspirada en una plataforma moderna de streaming
--  Diseño en modo oscuro
--  Animaciones fluidas del acordeón
--  Efectos luminosos al pasar el cursor
--  Diseño totalmente adaptable
--  Interacción de preguntas frecuentes con JavaScript
--  Tipografía limpia y moderna
--  Desplegado con Vercel
+- Interfaz inspirada en una plataforma moderna de streaming
+- Diseño en modo oscuro
+- Animaciones fluidas del acordeón
+- Efectos luminosos al pasar el cursor
+- Diseño totalmente adaptable
+- Interacción de preguntas frecuentes con JavaScript
+- Tipografía limpia y moderna
+- Desplegado con Vercel
 
 ## Tecnologías utilizadas
 - HTML5
@@ -29,8 +28,16 @@ Desarrollada con **HTML, CSS y JavaScript**, con animaciones fluidas, interfaz e
 - Bootstrap Icons
 - Google Fonts
 
-## Vista previa
+## Objetivo del proyecto
+**Este proyecto fue creado para practicar y mejorar las habilidades de desarrollo frontend, incluyendo:**
+- Manipulación del DOM
+- Manejo de eventos
+- Diseño adaptable
+- Transiciones y animaciones CSS
+- Mejoras de UI/UX
+- Componentes interactivos
 
+## Vista previa
 <div align="center">
   <img src="assets/beatflow-faq.png" width="600" alt="Vista previa de la interfaz de preguntas frecuentes de BeatFlow"/>
 </div>
@@ -62,15 +69,6 @@ cd beatflow-faq-ui
 ```
 
 Luego, simplemente abre `index.html` en tu navegador.
-
-## Objetivo del proyecto
-**Este proyecto fue creado para practicar y mejorar las habilidades de desarrollo frontend, incluyendo:**
-- Manipulación del DOM
-- Manejo de eventos
-- Diseño adaptable
-- Transiciones y animaciones CSS
-- Mejoras de UI/UX
-- Componentes interactivos
 
 ## Licencia
 Este proyecto es de código abierto y está disponible bajo la Licencia MIT.
